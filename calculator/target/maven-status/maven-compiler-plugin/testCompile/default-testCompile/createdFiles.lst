@@ -2,3 +2,4 @@ com/calculator/CalculatorTest.class
 com/calculator/CalculatorTest$ExceptionTests.class
 com/calculator/CalculatorTest$ArithmeticTests.class
 com/calculator/CalculatorTest$MemoryTrackingTests.class
+com/calculator/MainTest.class

@@ -3,7 +3,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.example.calculator</groupId>
+    <groupId>com.calculator</groupId>
     <artifactId>maven-calculator-app</artifactId>
     <version>1.0-SNAPSHOT</version>
 
@@ -24,7 +24,7 @@
         </dependency>
     </dependencies>
 
-    <build>
+<build>
     <plugins>
         <!-- Your existing surefire plugin -->
         <plugin>
@@ -46,7 +46,7 @@
                 <archive>
                     <manifest>
                         <!-- Specify the class containing your main method if you have one -->
-                        <!-- <mainClass>com.example.calculator.Main</mainClass> -->
+                        <mainClass>com.calculator.Main</mainClass>
                     </manifest>
                 </archive>
             </configuration>
